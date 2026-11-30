@@ -21,7 +21,7 @@
 Soy **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma** y actualmente me especializo en **ciberseguridad**. Mi perfil combina desarrollo backend, cloud y automatización, y me motiva entender un sistema en profundidad antes de mejorarlo.
 
 Me interesa la ciberseguridad, el cloud computing y la automatización con IA.
-Reto personal a largo plazo: trabajar algún día dentro de la **Fórmula 1** — los equipos de F1 mueven tanta ingeniería de software como cualquier tech company.
+Reto personal a largo plazo: trabajar algún día en la **Fórmula 1**.
 
 Todo lo demás, con más detalle, en mi **[portfolio](https://inigoo96.github.io)**.
 
